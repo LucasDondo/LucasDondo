@@ -11,12 +11,17 @@
 - 🎨 [GUI development with Rust and GTK4](https://gtk-rs.org/gtk4-rs/stable/latest/book) by Julian Hofer
 - 🦀 [The Rust Programming Language](https://doc.rust-lang.org/book) by Steve Klabnik, Carol Nichols and Chris Krycho
 
+### 📗 Design
+
+- ⚖️ [Laws of UX: Using Psychology to Design Better Products & Services](https://lawsofux.com/book) by Jon Yablonski
+- 🧟 [Don’t Make Me Think](https://sensible.com/dont-make-me-think) by Steve Krug `[WIP]`
+- 🧘🏼‍♂️ [Calm Technology: Principles and Patterns for Non-Intrusive Design](https://oreilly.com/library/view/calm-technology/9781491925874) by Amber Case
+
 ### 📒 Inspirational & more
 
 - 🎯 [Deep Work](https://calnewport.com/deep-work-rules-for-focused-success-in-a-distracted-world) by Cal Newport
 - 🕵🏼‍♂️ [Permanent Record](https://wikipedia.org/wiki/Permanent_Record_(autobiography)) by Edward Snowden
 - 🤔 [The Mythical Man-Month: Essays on Software Engineering](https://wikipedia.org/wiki/The_Mythical_Man-Month) by Fred Brooks
-- 🧘🏼‍♂️ [Calm Technology: Principles and Patterns for Non-Intrusive Design](https://oreilly.com/library/view/calm-technology/9781491925874) by Amber Case
 - 🌉 [Roads and Bridges: The Unseen Labor Behind Our Digital Infrastructure](https://fordfoundation.org/learning/library/research-reports/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure) by Nadia Eghbal
 
 # 👐🏼 Open source contributions
