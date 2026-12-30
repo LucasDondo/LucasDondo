@@ -14,8 +14,8 @@
 ### 📗 Design
 
 - 🧟 [Don’t Make Me Think](https://sensible.com/dont-make-me-think) by Steve Krug `[WIP]`
-- ⚖️ [Laws of UX: Using Psychology to Design Better Products & Services](https://lawsofux.com/book) by Jon Yablonski
 - 🧘🏼‍♂️ [Calm Technology: Principles and Patterns for Non-Intrusive Design](https://oreilly.com/library/view/calm-technology/9781491925874) by Amber Case
+- ⚖️ [Laws of UX: Using Psychology to Design Better Products & Services](https://lawsofux.com/book) by Jon Yablonski
 
 ### 📒 Inspirational & more
 
